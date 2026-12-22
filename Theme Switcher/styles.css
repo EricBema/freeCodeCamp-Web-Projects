@@ -1,0 +1,51 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    height: 100%;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#btn {
+    margin: 0.5rem 1rem;
+    padding: 0.5rem 1rem;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border: none;
+    border: 1px solid black;
+   
+    cursor: pointer;
+    background-color: bisque;
+    transition: transform 0.3s ease;
+}
+
+#btn:hover {
+    transform: scale(1.1);
+}
+#btn:active {
+    transform: scale(1);
+}
+
+#theme-dropdown {
+    border: 1px solid black;
+    margin: 0rem 1rem;
+    list-style-type: none;
+    width: 145px;
+}
+
+#theme-dropdown li{
+    padding: 0.2rem;    
+}
+
+#theme-dropdown li:hover {
+    background-color: rgb(221, 219, 219);
+}
+
+#status-msg {
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+}
